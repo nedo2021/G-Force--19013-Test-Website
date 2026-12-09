@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G-Force 19013 FTC Simulator</title>
+<meta name="description" content="A browser-based 3D FTC robotics simulator by G-Force #19013: drive a robot, draw autonomous paths and practise matches on CENTERSTAGE, INTO THE DEEP, DECODE and BIOBUZZ fields.">
+<link rel="icon" href="assets/gforce-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Orbitron:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sim.css">
+</head>
+<body class="menu-page">
+<div class="intro" id="intro" hidden>
+  <div class="intro-inner">
+    <img src="assets/gforce-logo.png" alt="G-Force logo">
+    <h1>G-FORCE 19013</h1>
+    <p>FTC SIMULATOR</p>
+    <button class="primary" id="introGo">PRESS START</button>
+  </div>
+</div>
+
+<div class="menu-wrap">
+  <header class="menu-head">
+    <img src="assets/gforce-logo.png" alt="G-Force logo">
+    <div>
+      <h1>G-FORCE 19013 · FTC SIMULATOR</h1>
+      <p id="curSeason">SEASON: —</p>
+    </div>
+  </header>
+
+  <main class="menu-main">
+    <nav class="menu-list" aria-label="Main menu" id="menuList">
+      <button data-pane="play">PLAY</button>
+      <button data-pane="seasons">SEASON SELECT</button>
+      <button data-pane="drive">DRIVE ROBOT</button>
+      <button data-pane="path">DRAW A PATH</button>
+      <button data-pane="challenges">CHALLENGES</button>
+      <button data-pane="build">BUILD A FIELD</button>
+      <button data-pane="robot">ROBOT SETUP</button>
+      <button data-pane="board">LEADERBOARD</button>
+      <button data-pane="settings">SETTINGS</button>
+    </nav>
+    <section class="menu-pane" id="pane" aria-live="polite"></section>
+  </main>
+
+  <footer class="foot">
+    Made by FTC team G-Force #19013. This is an unofficial practice tool, not a FIRST product: field layouts follow the official game manuals, and anything measured from drawings or simplified is listed under “Sources and what is approximated” on each season page.
+    Paths, settings and the leaderboard are saved only in this browser.
+    <a href="../index.html">Back to the G-Force website</a>
+  </footer>
+</div>
+
+<noscript><p style="padding:20px">The simulator needs JavaScript enabled.</p></noscript>
+<script type="module" src="js/menu.js"></script>
+</body>
+</html>

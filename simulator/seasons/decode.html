@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DECODE · G-Force 19013 FTC Simulator</title>
+<meta name="description" content="Drive a robot on a 3D DECODE (2025–26) FTC field, draw paths and play practice matches. Made by G-Force #19013.">
+<link rel="icon" href="../assets/gforce-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Orbitron:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/sim.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }</script>
+</head>
+<body data-season="decode">
+<div id="app"><p style="padding:20px">Loading the DECODE field… (this needs JavaScript and WebGL)</p></div>
+<noscript><p style="padding:20px">The simulator needs JavaScript enabled.</p></noscript>
+<script type="module">
+import { boot } from '../js/app.js';
+import season from '../js/seasons/decode.js';
+try { boot(season); }
+catch (e) {
+  console.error(e);
+  document.getElementById('app').innerHTML = '<div style="padding:24px;max-width:640px"><h2>The simulator could not start</h2><p>' + String(e.message).replace(/[<>&]/g, '') + '</p><p>It needs a browser with WebGL (current Chrome or Edge recommended). <a href="../index.html">Back to the menu</a></p></div>';
+}
+</script>
+</body>
+</html>
